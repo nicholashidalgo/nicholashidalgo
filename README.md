@@ -27,7 +27,6 @@ I build working examples of how to make data trustworthy and keep AI inside its 
 | Repository | What it shows |
 |---|---|
 | [certified-data-product-controls](https://github.com/nicholashidalgo/certified-data-product-controls) | Quality controls written as code and run against public federal spending data, with the results published |
-| [hilo-data](https://github.com/nicholashidalgo/hilo-data) | AI agents for data work, with a read-only SQL guard, prompt screening and tests that attack both |
 | [revenue-data-product](https://github.com/nicholashidalgo/revenue-data-product) | A data contract, and quality gates that run before a table is published |
 | [da-ops-command-center](https://github.com/nicholashidalgo/da-ops-command-center) | A dashboard design for data operations, shown with sample data |
 
@@ -35,6 +34,7 @@ I build working examples of how to make data trustworthy and keep AI inside its 
 
 | Repository | What it shows |
 |---|---|
+| [hilo-data](https://github.com/nicholashidalgo/hilo-data) | AI agents for data work, with a read-only SQL guard and prompt screening. Under security remediation, not for use with real data |
 | [ai_control_plane](https://github.com/nicholashidalgo/ai_control_plane) | Policy checks, approvals and audit logging for AI requests |
 | [agentic-os-control-plane](https://github.com/nicholashidalgo/agentic-os-control-plane) | A control layer for AI agents |
 | [investment-risk-reporting-mart](https://github.com/nicholashidalgo/investment-risk-reporting-mart) | Lineage and reconciliation on public SEC 13F filings |
